@@ -11,11 +11,11 @@ If you use this algorithm in scientific research or academic publications, pleas
 
 # How to compile and run
 
-The project should be compiled in build folder.
-Use command "cd build" to change directory to ./build.
+The project should be compiled in the build folder.
+Use the command "cd build" to change directory to ./build.
 Build result is in ./build/optimize. 
 
-Use following commands to
+Use the following commands to
 
 build:
 	
