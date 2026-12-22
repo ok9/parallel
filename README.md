@@ -1,6 +1,14 @@
 # parallel
 Parallel algorithm with OpenMPI of Bayesian-based global search with Hooke–Jeeves local refinement for multi-objective optimization problems
 
+# Citation
+
+If you use this algorithm in scientific research or academic publications, please cite the following papers:
+
+1. Litvinas, L. (2026). An open-source parallel algorithm of Bayesian-based global search with Hooke–Jeeves local refinement for multi-objective optimization problems. *Nonlinear Analysis: Modelling and Control*, 31(2), 463–476. https://doi.org/10.15388/namc.2026.31.45618
+2. Litvinas, L. (2022). A hybrid of Bayesian-based global search with Hooke–Jeeves local refinement for multi-objective optimization problems. *Nonlinear Analysis: Modelling and Control*, 27(3), 534–555. https://doi.org/10.15388/namc.2022.27.26558
+
+# How to compile and run
 
 Project should be compiled in build folder.
 Use comand "cd build" to change directory to ./build.
