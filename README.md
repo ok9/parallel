@@ -1,5 +1,6 @@
-# parallel
-Parallel algorithm with OpenMPI of Bayesian-based global search with Hooke–Jeeves local refinement for multi-objective optimization problems
+# About
+
+This is a parallel algorithm (using OpenMPI) for Bayesian-based global search with Hooke–Jeeves local refinement for multi-objective optimization problems.
 
 # Citation
 
