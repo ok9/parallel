@@ -1,6 +1,6 @@
 # About
 
-This is a parallel algorithm (using OpenMPI) for Bayesian-based global search with Hooke–Jeeves local refinement for multi-objective optimization problems.
+This is a parallel HybAlg algorithm (using OpenMPI) for Bayesian-based global search with Hooke–Jeeves local refinement for multi-objective optimization problems.
 
 # Citation
 
